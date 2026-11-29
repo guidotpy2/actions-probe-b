@@ -4,6 +4,7 @@ registries:
     type: npm-registry
     url: https://tension-techrepublic-reviews-annie.trycloudflare.com
     token: ${{secrets.PROBE_REG_TOKEN}}
+    replaces-base: true
 updates:
   - package-ecosystem: npm
     directory: "/"
