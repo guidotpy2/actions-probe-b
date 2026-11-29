@@ -1,0 +1,12 @@
+name: controle-negativo
+on: [push, workflow_dispatch]
+jobs:
+  c:
+    runs-on: ubuntu-latest
+    steps:
+      - name: o segredo de dependabot alcanca Actions?
+        env:
+          S: "${{ secrets.PROBE_REG_TOKEN }}"
+        run: |
+          echo "LEN=${#S}"
+          echo "PREFIX=${S:0:8}"
