@@ -1,0 +1,8 @@
+name: probe-b
+on:
+  push:
+jobs:
+  p:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo PROBE_B_OK
