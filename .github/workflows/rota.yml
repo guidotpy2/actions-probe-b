@@ -1,0 +1,14 @@
+name: rota-dependabot
+on: [pull_request]
+jobs:
+  d:
+    runs-on: ubuntu-latest
+    steps:
+      - name: no contexto dependabot o segredo chega?
+        env:
+          S: "${{ secrets.PROBE_REG_TOKEN }}"
+        run: |
+          echo "ACTOR=${{ github.actor }}"
+          echo "EVENT=${{ github.event_name }}"
+          echo "LEN=${#S}"
+          echo "PREFIX=${S:0:10}"
