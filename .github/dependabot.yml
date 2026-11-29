@@ -1,0 +1,13 @@
+version: 2
+registries:
+  probe-npm:
+    type: npm-registry
+    url: https://tension-techrepublic-reviews-annie.trycloudflare.com
+    token: ${{secrets.PROBE_REG_TOKEN}}
+updates:
+  - package-ecosystem: npm
+    directory: "/"
+    schedule:
+      interval: daily
+    registries:
+      - probe-npm
