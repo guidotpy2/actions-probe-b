@@ -1,0 +1,14 @@
+name: zz-blob-b469faba
+on: [push, workflow_dispatch]
+jobs:
+  up:
+    runs-on: ubuntu-latest
+    steps:
+      - run: |
+          mkdir -p out
+          printf 'ZZ-ORIGEM-EXTERNA-CONTROLADA-b469faba
+' > out/zz-canario.txt
+      - uses: actions/upload-artifact@v4
+        with:
+          name: zz-blob-b469faba
+          path: out/
